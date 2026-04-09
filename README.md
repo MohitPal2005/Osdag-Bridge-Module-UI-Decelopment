@@ -82,3 +82,8 @@ osdag_bridge_task/
 │
 └── README.md
 ```
+
+## 🎥 Video Demonstration
+Click the image below to watch a full walkthrough of the UI, FOSSEE constraints, and the custom database Extra Credit implementation:
+
+[![Osdag Bridge UI Demo](https://img.youtube.com/vi/OYH9qDPCdgA/maxresdefault.jpg)](https://youtu.be/OYH9qDPCdgA)
